@@ -32,6 +32,7 @@ lock:
 check:
     uv run mypy .
     uv run pyrefly check
+    uv run ty check
     uv run ruff check
 
 # build the Docker image

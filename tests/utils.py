@@ -2,7 +2,7 @@ from argparse import Namespace
 from pathlib import Path
 
 
-def create_run_args(  # noqa: PLR0913
+def create_run_args(  # noqa: PLR0913, PLR0917
     hook_id: str,
     hook_stage: str,
     hooks_repo_dir: Path,
@@ -38,6 +38,7 @@ def create_run_args(  # noqa: PLR0913
         color=False,
         verbose=False,
         show_diff_on_failure=False,
+        fail_fast=False,
         hook_stage=hook_stage,
         remote_branch=None,
         local_branch=None,

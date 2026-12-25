@@ -10,10 +10,10 @@ jobs:
   release:
     name: Release
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set version
         id: set-version
@@ -26,7 +26,7 @@ jobs:
           docker-hub-pass: "${{ secrets.DOCKER_HUB_PASS }}"
 
       - name: Build and publish Docker image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         env:
           DOCKER_BUILD_RECORD_UPLOAD: false
         with:
@@ -46,7 +46,7 @@ jobs:
           git add .pre-commit-hooks.yaml README.md
 
       - name: Update release branch
-        uses: tbcs/update-release-branch@20261225095819.e664eb88
+        uses: tbcs/update-release-branch@20261225104450.107231e6
         with:
           version: "${{ steps.set-version.outputs.version }}"
 

@@ -31,6 +31,7 @@ lock:
 # run validations and linters
 check:
     uv run mypy .
+    uv run pyrefly check
     uv run ruff check
 
 # build the Docker image

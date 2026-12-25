@@ -46,7 +46,7 @@ jobs:
           git add .pre-commit-hooks.yaml README.md
 
       - name: Update release branch
-        uses: tbcs/update-release-branch@20260509210007.10f287b4
+        uses: tbcs/update-release-branch@20261225095819.e664eb88
         with:
           version: "${{ steps.set-version.outputs.version }}"
 

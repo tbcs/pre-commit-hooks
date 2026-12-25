@@ -12,7 +12,7 @@ dev = [
   "ipython==9.19.1",
   "pre-commit==4.2.0",
   "gitpython==3.1.50",
-  "pytest==9.0.3",
+  "pytest==9.2.0",
   "pytest-xdist==3.8.0",
   "taplo==0.9.3",
 ]

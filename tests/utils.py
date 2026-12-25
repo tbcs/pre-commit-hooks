@@ -38,6 +38,7 @@ def create_run_args(  # noqa: PLR0913, PLR0917
         color=False,
         verbose=False,
         show_diff_on_failure=False,
+        fail_fast=False,
         hook_stage=hook_stage,
         remote_branch=None,
         local_branch=None,

@@ -40,7 +40,7 @@ Example `.pre-commit-config.yaml`:
 ```yaml
 repos:
   - repo: https://github.com/tbcs/pre-commit-hooks
-    rev: "20260509221342.dc6f3306"
+    rev: "20261225100329.9d0f4219"
     hooks:
       - id: style-java
       - id: commit-msg-restore
